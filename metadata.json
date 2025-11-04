@@ -1,0 +1,5 @@
+{
+  "name": "Trend Image Generator",
+  "description": "An AI-powered application to generate trendy photos. Users can upload their picture, choose from a variety of current trends, and let the AI create a unique and stylish image.",
+  "requestFramePermissions": []
+}
